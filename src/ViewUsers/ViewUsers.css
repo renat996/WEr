@@ -1,0 +1,83 @@
+.view-users {
+  padding: 2rem;
+  font-family: sans-serif;
+}
+
+.view-users__title {
+  font-size: 24px;
+  font-weight: 500;
+  margin-bottom: 1.5rem;
+  color: #1a1a1a;
+}
+
+.view-users__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 16px;
+}
+
+.user-card {
+  position: relative;
+  background: #ffffff;
+  border: 1px solid #e5e5e5;
+  border-radius: 12px;
+  padding: 1.25rem 1rem 1rem;
+  text-align: center;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.user-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.09);
+}
+
+.user-card--premium {
+  border-color: #c9b458;
+  background: #fffdf0;
+}
+
+.user-card__badge {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: #c9b458;
+  color: #5a4a00;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 3px 8px;
+  border-radius: 20px;
+  letter-spacing: 0.02em;
+}
+
+.user-card__avatar {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 12px;
+  border: 2px solid #e5e5e5;
+}
+
+.user-card--premium .user-card__avatar {
+  border-color: #c9b458;
+}
+
+.user-card__name {
+  font-size: 15px;
+  font-weight: 500;
+  color: #1a1a1a;
+  margin: 0 0 4px;
+}
+
+.user-card__profession {
+  font-size: 13px;
+  color: #6b6b6b;
+  margin: 0 0 6px;
+}
+
+.user-card__meta {
+  font-size: 12px;
+  color: #9b9b9b;
+  margin: 0;
+}
